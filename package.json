@@ -1,0 +1,15 @@
+
+{
+  "name": "4kstore-telegram-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "4K Store Telegram notification relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
